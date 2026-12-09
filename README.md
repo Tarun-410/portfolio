@@ -59,6 +59,6 @@ COURSE NAME / a personal project].
 
 ## Contact
 
-- Email: [your-email@gmail.com]
+- Email: tarun.patilw@gmail.com
 - GitHub: [github.com/Tarun-410](https://github.com/Tarun-410)
-- LinkedIn: [your LinkedIn link]
+- LinkedIn: www.linkedin.com/in/tarun-patil-cs
