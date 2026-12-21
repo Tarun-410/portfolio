@@ -7,8 +7,8 @@ A four-page personal portfolio website built with plain HTML and CSS.
 ## About
 
 I'm Tarun Patil, a B.Tech Computer Science student. This site presents my
-background, skills and projects. It was built as a college project for
-Web-development course.
+background, skills and projects. It was built as [a college project for
+COURSE NAME / a personal project].
 
 ## Pages
 
