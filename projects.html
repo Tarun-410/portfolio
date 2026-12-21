@@ -46,51 +46,93 @@
       </div>
     </section>
 
-    <!-- EDGE-TO-EDGE 3-COLUMN PROJECT GRID -->
+    <!-- STACKED PROJECT ROWS -->
     <section aria-label="Project Showcase" class="projects-showcase">
-      <div class="projects-grid">
+      <div class="container projects-list">
 
         <!-- Project 1: Kaushal-Marg-Prototype -->
-        <article tabindex="0" class="project-card">
-          <img src="images/kaushal-marg-prototype.png" alt="Kaushal-Marg-Prototype voice-based AI livelihood guidance platform screenshot" class="project-image">
-          <div class="project-overlay">
-            <p class="text-label-sm project-stack">AI • Voice • NSQF</p>
-            <h2 class="text-title-lg project-title">Kaushal-Marg-Prototype</h2>
-            <p class="text-body-md project-description">
+        <article class="project-row">
+          <input type="checkbox" id="lightbox-kaushal" class="lightbox-toggle" aria-label="Enlarge Kaushal-Marg-Prototype screenshot">
+          <label for="lightbox-kaushal" class="project-media" title="Click to enlarge screenshot">
+            <img src="images/kaushal-marg-prototype.png" alt="Kaushal-Marg-Prototype voice-based AI livelihood guidance platform screenshot" class="project-screenshot">
+          </label>
+          <div class="lightbox" role="dialog" aria-modal="true" aria-label="Kaushal-Marg-Prototype screenshot preview">
+            <label for="lightbox-kaushal" class="lightbox-backdrop" aria-label="Close enlarged screenshot"></label>
+            <div class="lightbox-dialog">
+              <label for="lightbox-kaushal" class="lightbox-close" aria-label="Close enlarged screenshot">✕</label>
+              <img src="images/kaushal-marg-prototype.png" alt="Kaushal-Marg-Prototype voice-based AI livelihood guidance platform screenshot" class="lightbox-image">
+            </div>
+          </div>
+          <div class="project-details">
+            <h2 class="project-row-title">Kaushal-Marg-Prototype</h2>
+            <ul class="project-tags" aria-label="Technologies used">
+              <li class="project-tag">AI</li>
+              <li class="project-tag">Voice</li>
+              <li class="project-tag">NSQF</li>
+            </ul>
+            <p class="project-row-description">
               AI-powered, voice-based livelihood and skill guidance platform built for 2026 SIH.
             </p>
-            <div class="project-actions">
-              <a href="https://github.com/winner-binary-minds/Kaushal-Marg-Prototype.git" target="_blank" rel="noopener noreferrer" class="btn-secondary-dark">CODE</a>
+            <div class="project-row-actions">
+              <a href="https://github.com/winner-binary-minds/Kaushal-Marg-Prototype.git" target="_blank" rel="noopener" class="project-code-btn">CODE</a>
             </div>
           </div>
         </article>
 
         <!-- Project 2: Ecomap -->
-        <article tabindex="0" class="project-card">
-          <img src="images/ecomap.png" alt="Ecomap interactive pollution reporting and air quality map screenshot" class="project-image">
-          <div class="project-overlay">
-            <p class="text-label-sm project-stack">Streamlit • Gemini 2.5 Flash • Python</p>
-            <h2 class="text-title-lg project-title">Ecomap</h2>
-            <p class="text-body-md project-description">
+        <article class="project-row">
+          <input type="checkbox" id="lightbox-ecomap" class="lightbox-toggle" aria-label="Enlarge Ecomap screenshot">
+          <label for="lightbox-ecomap" class="project-media" title="Click to enlarge screenshot">
+            <img src="images/ecomap.png" alt="Ecomap interactive pollution reporting and air quality map screenshot" class="project-screenshot">
+          </label>
+          <div class="lightbox" role="dialog" aria-modal="true" aria-label="Ecomap screenshot preview">
+            <label for="lightbox-ecomap" class="lightbox-backdrop" aria-label="Close enlarged screenshot"></label>
+            <div class="lightbox-dialog">
+              <label for="lightbox-ecomap" class="lightbox-close" aria-label="Close enlarged screenshot">✕</label>
+              <img src="images/ecomap.png" alt="Ecomap interactive pollution reporting and air quality map screenshot" class="lightbox-image">
+            </div>
+          </div>
+          <div class="project-details">
+            <h2 class="project-row-title">Ecomap</h2>
+            <ul class="project-tags" aria-label="Technologies used">
+              <li class="project-tag">Streamlit</li>
+              <li class="project-tag">Gemini 2.5 Flash</li>
+              <li class="project-tag">Python</li>
+            </ul>
+            <p class="project-row-description">
               Single-file Streamlit app using Multimodal AI to map citizen pollution incidents.
             </p>
-            <div class="project-actions">
-              <a href="https://github.com/Tarun-410/syntax-survivors-ecomap.git" target="_blank" rel="noopener noreferrer" class="btn-secondary-dark">CODE</a>
+            <div class="project-row-actions">
+              <a href="https://github.com/Tarun-410/syntax-survivors-ecomap.git" target="_blank" rel="noopener" class="project-code-btn">CODE</a>
             </div>
           </div>
         </article>
 
         <!-- Project 3: Checkmate-AI -->
-        <article tabindex="0" class="project-card">
-          <img src="images/checkmate-ai.png" alt="Checkmate-AI chess game analyzer and coaching platform screenshot" class="project-image">
-          <div class="project-overlay">
-            <p class="text-label-sm project-stack">Stockfish • LLM • Python</p>
-            <h2 class="text-title-lg project-title">Checkmate-AI</h2>
-            <p class="text-body-md project-description">
+        <article class="project-row">
+          <input type="checkbox" id="lightbox-checkmate" class="lightbox-toggle" aria-label="Enlarge Checkmate-AI screenshot">
+          <label for="lightbox-checkmate" class="project-media" title="Click to enlarge screenshot">
+            <img src="images/checkmate-ai.png" alt="Checkmate-AI chess game analyzer and coaching platform screenshot" class="project-screenshot">
+          </label>
+          <div class="lightbox" role="dialog" aria-modal="true" aria-label="Checkmate-AI screenshot preview">
+            <label for="lightbox-checkmate" class="lightbox-backdrop" aria-label="Close enlarged screenshot"></label>
+            <div class="lightbox-dialog">
+              <label for="lightbox-checkmate" class="lightbox-close" aria-label="Close enlarged screenshot">✕</label>
+              <img src="images/checkmate-ai.png" alt="Checkmate-AI chess game analyzer and coaching platform screenshot" class="lightbox-image">
+            </div>
+          </div>
+          <div class="project-details">
+            <h2 class="project-row-title">Checkmate-AI</h2>
+            <ul class="project-tags" aria-label="Technologies used">
+              <li class="project-tag">Stockfish</li>
+              <li class="project-tag">LLM</li>
+              <li class="project-tag">Python</li>
+            </ul>
+            <p class="project-row-description">
               AI-powered chess game analyzer and coaching platform with Stockfish and LLM feedback.
             </p>
-            <div class="project-actions">
-              <a href="https://github.com/Tarun-410/Checkmate-AI.git" target="_blank" rel="noopener noreferrer" class="btn-secondary-dark">CODE</a>
+            <div class="project-row-actions">
+              <a href="https://github.com/Tarun-410/Checkmate-AI.git" target="_blank" rel="noopener" class="project-code-btn">CODE</a>
             </div>
           </div>
         </article>
